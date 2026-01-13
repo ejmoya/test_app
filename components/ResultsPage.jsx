@@ -40,7 +40,7 @@ const ResultsPage = ({ searchParams, onSearch, onHospitalClick }) => {
             {/* Stats Section */}
             <div className="bg-white rounded-lg shadow p-6">
               <h2 className="text-2xl font-bold text-gray-900 mb-6">
-                Results for "{searchParams?.procedure}" in {searchParams?.location}
+                Results for &quot;{searchParams?.procedure}&quot; in {searchParams?.location}
               </h2>
               <div className="grid md:grid-cols-2 gap-6">
                 {/* Average Price Card */}

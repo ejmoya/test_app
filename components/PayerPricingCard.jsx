@@ -116,7 +116,7 @@ const PayerPricingCard = ({ pricingData }) => {
 
       {filteredPayers.length === 0 && (
         <div className="text-center py-8 text-gray-500">
-          No payers or plans found matching "{searchTerm}"
+          No payers or plans found matching &quot;{searchTerm}&quot;
         </div>
       )}
     </div>
