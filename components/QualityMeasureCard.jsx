@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 
 const QualityMeasureCard = ({ icon: Icon, name, score }) => {

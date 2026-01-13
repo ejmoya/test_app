@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import { ArrowLeft, Star, Phone, ExternalLink, Bed, DollarSign } from 'lucide-react';
 import { Heart, Shield, Users, Activity, Clock } from 'lucide-react';

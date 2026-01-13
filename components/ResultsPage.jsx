@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useMemo } from 'react';
 import SearchBarResults from '../components/SearchBarResults';
 import HospitalCard from '../components/HospitalCard';

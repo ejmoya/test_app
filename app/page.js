@@ -1,11 +1,13 @@
-import React, { useState } from 'react';
-import Header from './components/Header';
-import Footer from './components/Footer';
-import HomePage from './pages/HomePage';
-import ResultsPage from './pages/ResultsPage';
-import HospitalDetailsPage from './pages/HospitalDetailsPage';
+'use client';
 
-function App() {
+import { useState } from 'react';
+import Header from '../components/Header';
+import Footer from '../components/Footer';
+import HomePage from '../components/HomePage';
+import ResultsPage from '../components/ResultsPage';
+import HospitalDetailsPage from '../components/HospitalDetailsPage';
+
+export default function Page() {
   const [currentPage, setCurrentPage] = useState('home');
   const [selectedHospital, setSelectedHospital] = useState(null);
   const [searchParams, setSearchParams] = useState(null);
@@ -54,5 +56,3 @@ function App() {
     </div>
   );
 }
-
-export default App;
